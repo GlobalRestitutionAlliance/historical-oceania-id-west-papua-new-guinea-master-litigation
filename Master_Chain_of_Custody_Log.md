@@ -1,6 +1,6 @@
 # MASTER CHAIN OF CUSTODY LOG — Historical Indonesia Oppression of West Papua
 
-**Repo:** `historical-indonesia-oppression-west-papua`  
+**Repo:** `historical-oceania-id-west-papua-indonesian-occupation`  
 **Log generated:** 2026-12-19T11:00:00Z  
 **Classification:** HISTORICAL EVIDENCE — PENDING LEGAL REVIEW
 

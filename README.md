@@ -1,8 +1,10 @@
-# historical-indonesia-oppression-west-papua
+# historical-oceania-id-west-papua-indonesian-occupation
 
-**Track:** `Historical` (Track A) — **Continent:** `OCEANIA` — **Offending nation:** `Indonesia` — **Region:** `West Papua (formerly Netherlands New Guinea / Irian Jaya / Papua)` — **Event:** Indonesian occupation, annexation, and ongoing oppression of West Papua (1960s–present)
+**Track:** `Historical` (Track A) — **Continent:** `OCEANIA` — **Offending nation:** `Indonesia (ID)` — **Region:** `West Papua (formerly Netherlands New Guinea / Irian Jaya / Papua)` — **Event:** Indonesian occupation, annexation, and ongoing oppression of West Papua (1960s–present)
 
 This repository is the **foundation repo for the GRA historical track** — the structural twin of `current-north-america-us-ia-middletown-lead-azide-detonation` (current-events foundation), adapted for historical human-rights / decolonization litigation. Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+
+**Repository naming convention:** `historical-oceania-id-west-papua-indonesian-occupation` (Track-Continent-OffenderRegion-Event per `GlobalRestitutionAlliance/ops-meta-repo-registry` v1).
 
 ## Event (as documented by captured primary sources)
 
@@ -12,7 +14,7 @@ Full sourced detail: `00_Master_Knowledge_Base/executive_summary_dossier.md` and
 
 ## Status
 
-**PENDING_LEGAL_REVIEW.** **0 artifacts captured** (initialization). Evidence will be indexed in `03_Evidentiary_Exhibits/CITATION_INDEX.csv` (US-ID-WP-XXXX format): declassified cables (US/UK/Australia/UN archives), UN documents (UNTEA, UNRWA, GA resolutions, Special Rapporteur reports), Indonesian government documents, Papuan testimony (MRP declarations, OPM/TPNPB statements), NGO reports (Amnesty, HRW, TAPOL, ELSAM, Yale/ELSAM 2004), academic works, Papuan declarations (1971, 2000, 2011, 2017), court filings (Netherlands, Australia, US ATS cases), press archives. Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md`. **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
+**PENDING_LEGAL_REVIEW.** **0 artifacts captured** (initialization). Evidence will be indexed in `03_Evidentiary_Exhibits/CITATION_INDEX.csv` (ID-WP-XXXX format per GOVERNANCE.md): declassified cables (US/UK/Australia/UN archives), UN documents (UNTEA, UNRWA, GA resolutions, Special Rapporteur reports), Indonesian government documents, Papuan testimony (MRP declarations, OPM/TPNPB statements), NGO reports (Amnesty, HRW, TAPOL, ELSAM, Yale/ELSAM 2004), academic works, Papuan declarations (1971, 2000, 2011, 2017), court filings (Netherlands, Australia, US ATS cases), press archives. Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md`. **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
 
 ## Structure (Cuba-parallel, adapted for historical decolonization)
 
