@@ -1,0 +1,2 @@
+# Manifest generated 2026-12-19T11:00:00Z
+# Run: sha256sum <file> for verification
