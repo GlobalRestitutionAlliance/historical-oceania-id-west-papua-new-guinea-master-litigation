@@ -38,9 +38,9 @@ Indonesia's acquisition and continuing administration of West Papua constitutes 
 | 1961-1962 | Operation Trikora (Indonesian invasion) | Dutch/Indonesian/Australian/US cables; TNI archives |
 | 1962-08-15 | New York Agreement signed | UNGA 1752 (XVII); NY Agreement full text; UNTEA establishment |
 | 1962-10 to 1963-05 | UNTEA administration | UNTEA daily reports; UNTEA police/military reports |
-| 1963-05-01 | Indonesian administration begins | Transfer of authority documents; UNRWA establishment |
-| 1969-07 to 1969-08 | Act of Free Choice (PEPERA) | UN Sec-Gen report A/7723; UNRWA observer reports; Indonesian PEPERA records |
-| 1969-11-16 | UNGA Res. 2504 (XXIV) "takes note" | UNGA resolution text; voting record |
+| 1963-05-01 | Indonesian administration begins | Transfer of authority documents; UNTEA handover records |
+| 1969-07 to 1969-08 | Act of Free Choice (PEPERA) | UN Sec-Gen report A/7723; UNSG Representative (Ortiz-Sanz) reports; Indonesian PEPERA records |
+| 1969-11-19 | UNGA Res. 2504 (XXIV) "takes note" | UNGA resolution text; voting record (84-0-30) |
 | 1971 | Papuan Declaration of Independence | OPM proclamation; 1971 Papuan People's Declaration |
 | 1977-78 | Military operations (Jayapura/Wamena) | TNI operational orders; Amnesty/HRW reports; church records |
 | 1984 | Jayapura crackdown / OPM exodus to PNG | PNG border records; UNHCR cables; church/TAPOL reports |
@@ -52,7 +52,7 @@ Indonesia's acquisition and continuing administration of West Papua constitutes 
 | 2011 | Third Papua Congress | Declaration of Independence; crackdown records; KNPB/ULMWP |
 | 2017 | Petition to UN (1.8M signatures) | Petition text; UN delivery records; Indonesia rejection |
 | 2018-present | Nduga/Intan Jaya/Puncak operations | TNI operations; displacement data; church/ELSAM/HRW reports |
-| 2020 | Census (Papuans ~50% population) | BPS census microdata; demographic shift evidence |
+| 2020 | Census (Papuan share: no published 2020 figure found; ~66% in 2010, Elmslie 2017) | BPS census microdata; demographic shift evidence |
 
 ---
 
@@ -61,7 +61,7 @@ Indonesia's acquisition and continuing administration of West Papua constitutes 
 | Priority | Target | Archive / Method |
 |----------|--------|------------------|
 | 1 | UNTEA daily/weekly reports 1962-63 | UN Archives (NYC) |
-| 2 | UNRWA Act of Free Choice monitoring 1969 | UN Archives (NYC/Geneva) |
+| 2 | UNSG Representative (Ortiz-Sanz) Act of Free Choice monitoring 1969 | UN Archives (NYC/Geneva) |
 | 3 | Dutch New Guinea police/military intelligence 1960-62 | Nationaal Archief (Den Haag) |
 | 4 | Australian External Affairs cables 1961-69 | NAA (Canberra) — partial release |
 | 5 | US State Dept / CIA cables 1961-69 | NARA (FOIA/MDR) |
@@ -81,10 +81,12 @@ Indonesia's acquisition and continuing administration of West Papua constitutes 
 | 1980 | ~85% | ~15% | BPS 1980 Census |
 | 1990 | ~70% | ~30% | BPS 1990 Census |
 | 2000 | ~60% | ~40% | BPS 2000 Census |
-| 2010 | ~52% | ~48% | BPS 2010 Census |
-| 2020 | ~50% | ~50% | BPS 2020 Census |
+| 2010 | ~66% | ~34% | Elmslie 2017 (BPS census data) |
+| 2020 | no published census share found | — | correction note: see suggested_corrections.md |
 
 *Trend: Systematic demographic engineering via transmigration + spontaneous migration*
+
+*Correction (contributed_research/suggested_corrections.md, 2026-12): census-based Papuan-share figures are ~96% (1971) and ~66% (2010, Elmslie 2017); no published 2020 census share found; intermediate rows unrevised pending capture.*
 
 ---
 
@@ -104,7 +106,7 @@ Indonesia's acquisition and continuing administration of West Papua constitutes 
 
 ## Next Actions
 
-1. **Activate capture queue** — prioritize UNTEA/UNRWA/Dutch archives
+1. **Activate capture queue** — prioritize UNTEA/Ortiz-Sanz/Dutch archives
 2. **File FOIA/MDR requests** — NARA, NAA, NARA CIA/State
 3. **Engage Dutch archives** — Nationaal Archief research visit
 4. **Map Papuan declarations** — 1971, 2000, 2011, 2017 full texts

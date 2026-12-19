@@ -1,7 +1,7 @@
 actor_id,name,role_org,role_in_event,source_citations,verification_note
 A-01,Indonesia (State),Republic of Indonesia,Offending state — annexation, occupation, administration of West Papua (1963–present),,
 A-02,Netherlands (State),Kingdom of the Netherlands,Former administering power (1949-1962); NY Agreement signatory; transferred administration to UNTEA/Indonesia,,
-A-03,United Nations,United Nations (GA, SC, SC, HRC, OHCHR, UNTEA, UNRWA),Supervising power (UNTEA 1962-63); Act of Free Choice oversight (UNRWA); human rights monitoring (HRC, Special Rapporteurs),,
+A-03,United Nations,United Nations (GA, SC, HRC, OHCHR, UNTEA, UNSG Representative for the act of free choice),Supervising power (UNTEA 1962-63); Act of Free Choice oversight (UNSG Representative Ortiz-Sanz); human rights monitoring (HRC, Special Rapporteurs),,
 A-04,Australia (State),Commonwealth of Australia,Regional power; 1960s policy support for Indonesian administration; intelligence sharing; Lombok Treaty 2006,,
 A-05,United States (State),United States of America,1960s policy architect (Kennedy/Johnson); NY Agreement mediator; military aid to Indonesia (IMET, FMF); Freeport investor,,
 A-06,TNI (Tentara Nasional Indonesia),Indonesian National Armed Forces,Primary occupying force; operational command (Kodam XVII/Cenderawasih, Kopassus, Raider battalions),,
@@ -24,7 +24,7 @@ A-22,2011 Third Papua Congress,Third Papua Congress (Jayapura, 2011),Declaration
 A-23,2017 Petition to UN,2017 Petition to UN (1.8M signatures claimed),Delivered to UN Secretary-General; rejected by Indonesia; human rights catalogue,,
 A-24,Indonesian Government Archives (ANRI),Arsip Nasional Republik Indonesia,Colonial & post-colonial West Papua records (restricted access),,
 A-25,Dutch National Archives (Nationaal Archief),Nationaal Archief (Den Haag),Netherlands New Guinea collections 1945-1963 (partially digitized),,
-A-26,UN Archives (NYC/Geneva),United Nations Archives,UNTEA/UNRWA records; Act of Free Choice files; GA/SC/HRC records,,
+A-26,UN Archives (NYC/Geneva),United Nations Archives,UNTEA/Ortiz-Sanz records; Act of Free Choice files; GA/SC/HRC records,,
 A-27,Australian National Archives,National Archives of Australia (Canberra),1960s West Papua cables; Dept. External Affairs records (partial release),,
 A-28,US National Archives (NARA),National Archives and Records Administration (College Park),State Dept / CIA / JCS cables 1960s (FOIA releases),,
 A-29,Freeport-McMoRan Archives,Freeport-McMoRan corporate archives,Internal memos, environmental studies, Contract of Work negotiations (discovery only),,

@@ -8,7 +8,7 @@
 
 **Lead:** The 1962 New York Agreement (Art. 18) required an "act of self-determination" in accordance with international practice. The 1969 Act of Free Choice used **1,025 hand-picked electors** under military supervision — not "all adults, male and female, not foreign nationals" as required by UNGA 1541 (XV) Principle VI.
 
-**Evidence needed:** NY Agreement text; UNGA 1541 (XV); UNGA 2504 (XXIV); UN Sec-Gen report A/7723; Indonesian PEPERA administration records; UNRWA observer reports.
+**Evidence needed:** NY Agreement text; UNGA 1541 (XV); UNGA 2504 (XXIV); UN Sec-Gen report A/7723; Indonesian PEPERA administration records; UNSG Representative (Ortiz-Sanz) observer reports.
 
 **Legal anchor:** UN Charter Art. 1(2); ICCPR Art. 1; ICESCR Art. 1; UNGA 1514 (XV) Declaration on Colonial Independence; UNGA 1541 (XV) Principles; ICJ Western Sahara (1975) Advisory Opinion.
 
@@ -18,7 +18,7 @@
 
 **Lead:** The PEPERA was conducted via **musyawarah (consensus)** of 1,025 electors — not "one person, one vote." Electors were **selected by Indonesian military**, conducted under military supervision, with **no UN verification of free choice**. UNGA 2504 (XXIV) merely "took note" — did not endorse.
 
-**Key evidence:** UN Secretary-General Report A/7723 (paras 34-38 on methodology); UNRWA observer reports; Indonesian PEPERA administration records; elector selection criteria; UNRWA observer reports noting "atmosphere of intimidation."
+**Key evidence:** UN Secretary-General Report A/7723 (paras 34-38 on methodology); UNSG Representative (Ortiz-Sanz) observer reports; Indonesian PEPERA administration records; elector selection criteria; Ortiz-Sanz observer reports noting "atmosphere of intimidation."
 
 **Legal anchor:** Vienna Convention Art. 51 (coercion of state), Art. 52 (coercion by force); NY Agreement Art. 18 ("in accordance with international practice"); ICCPR Art. 25 (genuine periodic elections); UNGA 1541 Principle VI.
 
@@ -44,7 +44,7 @@
 
 **Lead:** Cumulative policies — killings, bodily/mental harm, conditions of life calculated to destroy (transmigration, resource theft, cultural suppression) — may meet Genocide Convention Art. II threshold.
 
-**Key evidence:** Demographic shift (96%→50% Papuan); cultural suppression (language bans, education in Indonesian only); resource destruction (tailings poisoning); leadership decapitation (Eluay, etc.); forced displacement.
+**Key evidence:** Demographic shift (~96% (1971) to ~66% (2010, Elmslie 2017); no published 2020 census share); cultural suppression (language bans, education in Indonesian only); resource destruction (tailings poisoning); leadership decapitation (Eluay, etc.); forced displacement.
 
 **Legal anchor:** Genocide Convention Art. II(a)-(e); Rome Statute Art. 6; ICTR Akayesu (intent); ICTY Krstić (partial destruction).
 
@@ -87,7 +87,7 @@
 
 ## F-07. Transmigration / Demographic Engineering
 
-**Lead:** Indonesian transmigration program (1970s–present) systematically shifted demographics: Papuans from **~96% (1971)** to **~50% (2020)**. Transmigrants (mostly Javanese) received land, housing, subsidies — Papuans displaced.
+**Lead:** Indonesian transmigration program (1970s–present) systematically shifted demographics: Papuans from **~96% (1971)** to **~66% (2010, Elmslie 2017)**; no published 2020 census share found (later figures are estimates/projections). Transmigrants (mostly Javanese) received land, housing, subsidies — Papuans displaced.
 
 **Key data:**
 | Year | Papuan % | Source |
@@ -96,8 +96,8 @@
 | 1980 | ~85% | BPS 1980 Census |
 | 1990 | ~70% | BPS 1990 Census |
 | 2000 | ~60% | BPS 2000 Census |
-| 2010 | ~52% | BPS 2010 Census |
-| 2020 | ~50% | BPS 2020 Census |
+| 2010 | ~66% | Elmslie 2017 (BPS census data) |
+| 2020 | no published census share found | correction: no published 2020 figure (suggested_corrections.md) |
 
 **Legal anchor:** ICCPR Art. 12 (freedom of movement/residence); CERD Art. 5(d)(i); UNDRIP Art. 8 (no forced assimilation), Art. 10 (no forced removal); Rome Statute Art. 7(1)(d) (forcible transfer as CAH).
 
@@ -163,9 +163,9 @@
 
 ## F-14. UN Responsibility / Failure to Protect
 
-**Lead:** UNTEA/UNRWA **failed to ensure** genuine act of self-determination (1962-69); subsequent GA/HRC **failed to act** on credible CAH/genocide evidence (1998-present).
+**Lead:** UNTEA and the UNSG Representative (Ortiz-Sanz) **failed to ensure** genuine act of self-determination (1962-69); subsequent GA/HRC **failed to act** on credible CAH/genocide evidence (1998-present).
 
-**Key evidence:** UNTEA mandate vs. performance; UNRWA observer reports vs. GA 2504 (XXIV); Special Rapporteur reports (1995-present) vs. GA/HRC inaction; Srebrenica precedent (ICJ 2007) — UN responsibility for failure to prevent.
+**Key evidence:** UNTEA mandate vs. performance; Ortiz-Sanz observer reports vs. GA 2504 (XXIV); Special Rapporteur reports (1995-present) vs. GA/HRC inaction; Srebrenica precedent (ICJ 2007) — UN responsibility for failure to prevent.
 
 **Legal anchor:** UN Charter Art. 1, 55, 56; ARIO (2011); Srebrenica precedent (ICJ 2007); Articles on Responsibility of IOs.
 

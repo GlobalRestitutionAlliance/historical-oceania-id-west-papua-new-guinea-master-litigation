@@ -32,7 +32,7 @@
 
 | Date | Event | Evidence Target |
 |------|-------|-----------------|
-| 1963-05-01 | Indonesia assumes administration (end of UNTEA) | Transfer of authority docs; UNRWA establishment |
+| 1963-05-01 | Indonesia assumes administration (end of UNTEA) | Transfer of authority docs; UNTEA handover records |
 | 1963-05 | Indonesian administration begins | Indonesian gubernatorial decrees; TNI deployment orders |
 
 ---
@@ -41,9 +41,9 @@
 
 | Date | Event | Evidence Target |
 |------|-------|-----------------|
-| 1969-07 to 1969-08 | Act of Free Choice (PEPERA) conducted | UN Secretary-General Report A/7723; UNRWA observer reports; Indonesian PEPERA records; 1,025 elector lists |
+| 1969-07 to 1969-08 | Act of Free Choice (PEPERA) conducted | UN Secretary-General Report A/7723; UNSG Representative (Ortiz-Sanz) observer reports; Indonesian PEPERA records; 1,025 elector lists |
 | 1969-08-02 | UN Secretary-General transmits report to GA | UN Doc A/7723 |
-| 1969-11-16 | UNGA Resolution 2504 (XXIV) "takes note" | UNGA Res. 2504 (XXIV) text; voting record (84-0-30) |
+| 1969-11-19 | UNGA Resolution 2504 (XXIV) "takes note" (84-0-30) | UNGA Res. 2504 (XXIV) text; voting record |
 
 ---
 
@@ -113,7 +113,7 @@
 
 | Date | Event | Evidence Target |
 |------|-------|-----------------|
-| 2020 | Census (Papuans ~50% population) | BPS census microdata |
+| 2020 | Census (Papuan share: no published 2020 figure found; ~66% in 2010, Elmslie 2017) | BPS census microdata |
 | 2021-04 | April 2021 attacks (TPNPB) | TPNPB statements; TNI response; IDP data |
 | 2022 | UN High Commissioner visit (denied) | OHCHR statements; Indonesia rejection |
 | 2023 | Intensified operations (Intan Jaya, Puncak, Yahukimo) | TNI ops; church/ELSAM/HRW displacement data |

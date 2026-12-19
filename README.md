@@ -8,13 +8,13 @@ This repository is the **foundation repo for the GRA historical track** — the 
 
 ## Event (as documented by captured primary sources)
 
-Following the 1962 **New York Agreement**, Indonesia assumed administrative control of **Netherlands New Guinea** under UNTEA/UNRWA supervision. The 1969 **Act of Free Choice (PEPERA)** — conducted under Indonesian military supervision with 1,025 hand-picked electors — ratified integration into Indonesia. The process has been widely documented as **neither free nor fair** (UNGA Resolution 2504 (XXIV) noted "took note" without endorsing; subsequent UN human rights bodies, NGOs, and the 2004 Yale Law School / ELSAM report concluded it failed international standards). Since 1963, Indonesia has maintained a **heavy military presence**, restricted foreign access, and implemented **transmigration programs** shifting demographics. **Human rights violations** — extrajudicial killings, torture, arbitrary detention, suppression of political expression, environmental destruction from resource extraction (Grasberg/Freeport) — are documented by UN Special Rapporteurs, Amnesty International, Human Rights Watch, TAPOL, ELSAM, and the Papuan Peoples' Assembly (MRP). **Resource extraction** (copper/gold at Grasberg, timber, gas) fuels the Indonesian state while Papuans remain impoverished. **Demographic engineering** via transmigration has reduced Papuans from ~96% (1971) to ~50% (2020 census) of the population.
+Following the 1962 **New York Agreement**, Indonesia assumed administrative control of **Netherlands New Guinea** under UNTEA supervision. The 1969 **Act of Free Choice (PEPERA)** — conducted under Indonesian military supervision with 1,025 hand-picked electors — ratified integration into Indonesia. The process has been widely documented as **neither free nor fair** (UNGA Resolution 2504 (XXIV) noted "took note" without endorsing; subsequent UN human rights bodies, NGOs, and the 2004 Yale Law School / ELSAM report concluded it failed international standards). Since 1963, Indonesia has maintained a **heavy military presence**, restricted foreign access, and implemented **transmigration programs** shifting demographics. **Human rights violations** — extrajudicial killings, torture, arbitrary detention, suppression of political expression, environmental destruction from resource extraction (Grasberg/Freeport) — are documented by UN Special Rapporteurs, Amnesty International, Human Rights Watch, TAPOL, ELSAM, and the Papuan Peoples' Assembly (MRP). **Resource extraction** (copper/gold at Grasberg, timber, gas) fuels the Indonesian state while Papuans remain impoverished. **Demographic engineering** via transmigration has reduced Papuans from ~96% (1971) to ~66% (2010 census, Elmslie 2017); no published 2020 census share found - later figures are estimates or projections.
 
 Full sourced detail: `00_Master_Knowledge_Base/executive_summary_dossier.md` and `event_chronology.md` (every fact cited to a hashed capture).
 
 ## Status
 
-**PENDING_LEGAL_REVIEW.** **0 artifacts captured** (initialization). Evidence will be indexed in `03_Evidentiary_Exhibits/CITATION_INDEX.csv` (ID-WP-XXXX format per GOVERNANCE.md): declassified cables (US/UK/Australia/UN archives), UN documents (UNTEA, UNRWA, GA resolutions, Special Rapporteur reports), Indonesian government documents, Papuan testimony (MRP declarations, OPM/TPNPB statements), NGO reports (Amnesty, HRW, TAPOL, ELSAM, Yale/ELSAM 2004), academic works, Papuan declarations (1971, 2000, 2011, 2017), court filings (Netherlands, Australia, US ATS cases), press archives. Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md`. **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
+**PENDING_LEGAL_REVIEW.** **0 artifacts captured** (initialization). Evidence will be indexed in `03_Evidentiary_Exhibits/CITATION_INDEX.csv` (ID-WP-XXXX format per GOVERNANCE.md): declassified cables (US/UK/Australia/UN archives), UN documents (UNTEA, UNSG Representative Ortiz-Sanz, GA resolutions, Special Rapporteur reports), Indonesian government documents, Papuan testimony (MRP declarations, OPM/TPNPB statements), NGO reports (Amnesty, HRW, TAPOL, ELSAM, Yale/ELSAM 2004), academic works, Papuan declarations (1971, 2000, 2011, 2017), court filings (Netherlands, Australia, US ATS cases), press archives. Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md`. **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
 
 ## Structure (Cuba-parallel, adapted for historical decolonization)
 
@@ -43,7 +43,7 @@ Adaptation notes vs. current-events foundation: `04_International_Tribunals/` an
 ## Key document map (to be populated)
 
 - **UNGA Resolutions:** 1752 (XVII) [1962 NY Agreement endorsement], 2504 (XXIV) [1969 Act of Free Choice "took note"], 31/32 [1976 self-determination], subsequent GA/CHR/HRC resolutions
-- **UNTEA/UNRWA Records:** 1962-1963 administration records
+- **UNTEA / UNSG Representative (Ortiz-Sanz) Records:** 1962-1963 administration; 1969 Act of Free Choice monitoring
 - **Act of Free Choice (1969):** UN Secretary-General report (A/7723), Indonesian PEPERA records, UN observer reports
 - **Indonesian Military Operations:** Trikora (1961-62), subsequent operations (1977-78, 1984, 1998-99, 2003-04, 2011, 2018-present)
 - **Papuan Declarations:** 1971 Papuan People's Declaration, 2000 Papua Congress, 2011 Third Papua Congress, 2017 Petition to UN
@@ -63,7 +63,7 @@ Adaptation notes vs. current-events foundation: `04_International_Tribunals/` an
 ## Known capture gaps (tracked in `pipeline/`)
 
 - Dutch National Archives (Nationaal Archief) — New Guinea collections (1945-1963) — access restrictions
-- UN Archives (NYC/Geneva) — UNTEA/UNRWA/Act of Free Choice records — on-site research needed
+- UN Archives (NYC/Geneva) — UNTEA/Ortiz-Sanz/Act of Free Choice records — on-site research needed
 - Indonesian National Archives (ANRI) — restricted access
 - Australian National Archives — 1960s West Papua cables (partial release)
 - US National Archives (NARA) — State Dept / CIA cables (partial FOIA release)
