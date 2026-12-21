@@ -1,0 +1,13 @@
+{
+  "source_id": "ID-WP-0052",
+  "original_url": "http://papuanarchive.org:80/map/reports/fetch_reports",
+  "wayback_url": "http://web.archive.org/web/20190316204348/http://papuanarchive.org:80/map/reports/fetch_reports",
+  "wayback_timestamp": "20190316204348",
+  "content_type": "text/html",
+  "bytes": 27886,
+  "sha256": "8259a89afec3c6fb22e11b19775b6d978925502f65e39c444ee9bdaa086076a3",
+  "captured_at": "2026-12-21T06:14:45Z",
+  "custodian": "Papuan Archive (via Internet Archive)",
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "note": "Live domain blocked at the client; archived copy captured."
+}
