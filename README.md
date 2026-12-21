@@ -1,10 +1,10 @@
-# moana-melanesia-id-west-papua-master-litigation
+# pacific-id-west-papua-master-litigation
 
-**Track:** `Historical` (Track A) — **Continent:** `OCEANIA` — **Offending nation:** `Indonesia (ID)` — **Region:** `West Papua (formerly Netherlands New Guinea / Irian Jaya / Papua)` — **Event:** Indonesian occupation, annexation, and ongoing oppression of West Papua (1960s–present)
+**Track:** `Historical` (Track A) — **Continent:** `PACIFIC` — **Offending nation:** `Indonesia (ID)` — **Region:** `West Papua (formerly Netherlands New Guinea / Irian Jaya / Papua)` — **Event:** Indonesian occupation, annexation, and ongoing oppression of West Papua (1960s–present)
 
 This repository is the **foundation repo for the GRA historical track** — the structural twin of `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` (current-events foundation), adapted for historical human-rights / decolonization litigation. Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
-**Repository naming convention:** `moana-melanesia-id-west-papua-master-litigation` (Track-Continent-OffenderRegion-Event per `GlobalRestitutionAlliance/ops-meta-repo-registry` v1).
+**Repository naming convention:** `pacific-id-west-papua-master-litigation` (Track-Continent-OffenderRegion-Event per `GlobalRestitutionAlliance/ops-meta-repo-registry` v1).
 
 ## Event (as documented by captured primary sources)
 
