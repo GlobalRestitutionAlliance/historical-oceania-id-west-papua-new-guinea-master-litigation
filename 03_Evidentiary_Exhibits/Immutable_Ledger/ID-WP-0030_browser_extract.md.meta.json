@@ -1,0 +1,12 @@
+{
+  "source_id": "ID-WP-0030",
+  "original_url": "https://apnews.com/article/efceacca3aaa481db3b8df77353c6620",
+  "method": "browse plugin eval (user browser)",
+  "content_type": "text/markdown",
+  "bytes": 6451,
+  "sha256": "0eb61bebc6f8e8370f8638ac0263f43c3b530824f733bb1a3813a58c8fbe65b0",
+  "captured_at": "2026-12-21T06:10:06Z",
+  "custodian": "AP News",
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "note": "Extracted page text (capped at 6000 chars), not original HTML bytes."
+}
