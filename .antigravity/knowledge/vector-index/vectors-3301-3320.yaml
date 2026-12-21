@@ -1,0 +1,228 @@
+vector_index:
+  scope: "West Papua restitution research vectors (WPH)"
+  total_vectors: 20
+  index_total: 3320
+  catalog_items: 166
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "WPH-VEC-3301"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "UN documents"
+    source_anchor: "https://digitallibrary.un.org"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3302"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.ohchr.org"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3303"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://treaties.un.org"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3304"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.archives.gov"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3305"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3306"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3307"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3308"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3309"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3310"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Australian archives"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3311"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Japanese occupation records"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3312"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3313"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3314"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3315"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3316"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3317"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Indonesian and international press"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3318"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3319"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Missionary and church records"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3320"
+    item_id: "DOC-H-0166"
+    period: "Oct 2026"
+    subject: "West Papua"
+    category: "COMPILATION SECTION 14"
+    event: "Oct 2026 - Papuan civil society groups call for unconditional UN access; Indonesia says the visit is \"on the right path.\" No date had been set. - [[11]](#src-11)"
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "PENDING"
+    source_ref: "[[11]](#src-11)"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
