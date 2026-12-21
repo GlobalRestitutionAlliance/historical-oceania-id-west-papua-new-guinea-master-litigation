@@ -1,0 +1,19 @@
+{
+  "source_id": "ID-WP-0029",
+  "lead_id": "WP-DISC-0001",
+  "url": "https://www.reaganlibrary.gov/public/2022-11/40-654-6282799-150-006-2022.pdf",
+  "final_url": "https://www.reaganlibrary.gov/public/2022-11/40-654-6282799-150-006-2022.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 5834660,
+  "sha256": "72125d9bd79e8c0f27dadfd49db870fc05f8a4858ac3c1b63b005aac87dee2b3",
+  "captured_at": "2026-12-21T05:49:32Z",
+  "custodian": "Reagan Presidential Library",
+  "headers": {
+    "Content-Type": "application/pdf",
+    "Content-Length": "5834660",
+    "Last-Modified": "Fri, 06 Nov 2026 15:29:28 GMT",
+    "ETag": "\"6aedf258-5907a4\""
+  },
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

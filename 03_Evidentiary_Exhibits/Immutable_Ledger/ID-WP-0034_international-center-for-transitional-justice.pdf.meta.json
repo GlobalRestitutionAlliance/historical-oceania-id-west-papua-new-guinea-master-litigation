@@ -1,0 +1,19 @@
+{
+  "source_id": "ID-WP-0034",
+  "lead_id": "WP-DISC-0006",
+  "url": "https://www.ictj.org/sites/default/files/ICTJ-IDN-Enough-Women_Papua-Report-2010.pdf",
+  "final_url": "https://www.ictj.org/sites/default/files/ICTJ-IDN-Enough-Women_Papua-Report-2010.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 1157731,
+  "sha256": "0edea5ad08d90772364ffeaa79dafb9c7ac1c322c2865c8a9f46d91f287e1fb3",
+  "captured_at": "2026-12-21T05:49:32Z",
+  "custodian": "International Center for Transitional Justice",
+  "headers": {
+    "Content-Type": "application/pdf",
+    "Content-Length": "1157731",
+    "ETag": "\"6230aa79-11aa63\"",
+    "Last-Modified": "Tue, 15 Mar 2022 15:02:17 GMT"
+  },
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

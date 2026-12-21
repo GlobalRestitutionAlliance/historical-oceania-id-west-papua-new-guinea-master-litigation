@@ -1,0 +1,16 @@
+{
+  "source_id": "ID-WP-0039",
+  "lead_id": "WP-DISC-0011",
+  "url": "https://web.archive.org/web/20230801064453/https://suarapapua.com/2023/07/31/bapak-berjuang-untuk-papua-merdeka",
+  "final_url": "https://web.archive.org/web/20240425120955/https://suarapapua.com/2023/07/31/bapak-berjuang-untuk-papua-merdeka/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 317627,
+  "sha256": "8971e11c3ff377af8143b8c9c58803ca1030c7a889a920c46276640570473e6f",
+  "captured_at": "2026-12-21T05:49:32Z",
+  "custodian": "Suara Papua",
+  "headers": {
+    "Content-Type": "text/html; charset=UTF-8"
+  },
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

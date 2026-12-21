@@ -1,0 +1,16 @@
+{
+  "source_id": "ID-WP-0041",
+  "lead_id": "WP-DISC-0013",
+  "url": "http://www.westpapuaparliament.org/actoffreechoice",
+  "final_url": "http://www.westpapuaparliament.org/actoffreechoice/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 173606,
+  "sha256": "dbfddbb6667fee453b3614a32a2cea4730c8d2baa3df64c9cd4f9778b81c4651",
+  "captured_at": "2026-12-21T05:49:32Z",
+  "custodian": "West Papua National Parliament",
+  "headers": {
+    "Content-Type": "text/html; charset=UTF-8"
+  },
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

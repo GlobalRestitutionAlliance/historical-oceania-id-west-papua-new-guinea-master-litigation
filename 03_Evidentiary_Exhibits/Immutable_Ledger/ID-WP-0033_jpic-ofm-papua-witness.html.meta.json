@@ -1,0 +1,16 @@
+{
+  "source_id": "ID-WP-0033",
+  "lead_id": "WP-DISC-0005",
+  "url": "https://blog.witness.org/2025/07/community-led-documentation-in-west-papua",
+  "final_url": "https://blog.witness.org/2025/07/community-led-documentation-in-west-papua/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 137684,
+  "sha256": "e7c5ae595c1d86ee023b5a2e7178b092f2aea23ba5756e89ff8e00d6bfb6704c",
+  "captured_at": "2026-12-21T05:49:32Z",
+  "custodian": "JPIC OFM Papua / WITNESS",
+  "headers": {
+    "Content-Type": "text/html; charset=UTF-8"
+  },
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}
