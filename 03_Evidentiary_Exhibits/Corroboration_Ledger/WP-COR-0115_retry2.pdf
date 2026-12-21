@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = ['scispace.com'];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AG7IV6w1vcBB/Fnvi7AqmKOAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMoJznWStrF9HFg2/XAgEQgDvxxQMkp8lsui709/uD+ePhkhgoesEOb/PrxqYFy+S9Rm6WHtAHv4iWw/YpVkynLaQ+aCNoixgMJAQlLg==",
+          "iv":"D57S5wBRPAAAFZty",
+          "context":"gFHZVHEhK9Go60bIiJB8UpyKcRAyDPDsGaAONhxZcJPq7kL2FU4iYehk9Ei1wAmtL5OzdxJ8U39qlv4io2vRp9GPO33E9znwLQiVt+fhkMwdURQYJy/kUNSK0UUQU35feqBP3cw8258CmL80/RYBQkE7o+bXE5TaX4CXd8pzbv99zI03v+n7Gx37coUeOIgNe7CUQKvPcdUg5cgLG4PcFo+b4OSv//pPTTu0X4T/Sdq1SCr748JWN3WgZbOkfWBmFUseFyTQQdMtMebSGefneJX6mMrl6y+HxPtWWmd3qdPNbMbQBWKclD5Wo9aiWunr1aW5uvrWQrhC/QE/nUlZMK0PbXcQhndViVioqx3MxyAX77HS1DAVUg=="
+};
+    </script>
+    <script src="https://c67d66c175ac.e50695f8.us-east-1.token.awswaf.com/c67d66c175ac/2c76fa3b092f/1568e5b47fde/challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>
