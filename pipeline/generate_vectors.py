@@ -1,5 +1,5 @@
 """Indonesia-master vector extension: catalog items not yet indexed x 20 families.
-Base index is never rewritten; counts are computed from the catalog and the existing index."""'
+Base index is never rewritten; counts are computed from the catalog and the existing index."""
 import csv, os, re, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -1,0 +1,2008 @@
+vector_index:
+  scope: "West Papua restitution research vectors (WPH) - Indonesia master extension"
+  total_vectors: 200
+  index_total: 3520
+  catalog_items: 10
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "WPH-VEC-3321"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3322"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3323"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3324"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3325"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3326"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3327"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3328"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3329"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3330"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3331"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3332"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3333"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3334"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3335"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3336"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3337"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3338"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3339"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3340"
+    item_id: "ID-ITEM-0167"
+    period: "1967-1972"
+    subject: "West Papua"
+    category: "Corporate extraction"
+    event: "1967-1972 - Freeport Indonesia signs its Contract of Work with the Suharto government and begins mining on Amungme and Kamoro lands."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3341"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3342"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3343"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3344"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3345"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3346"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3347"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3348"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3349"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3350"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3351"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3352"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3353"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3354"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3355"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3356"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3357"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3358"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3359"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3360"
+    item_id: "ID-ITEM-0168"
+    period: "1970s-1990s"
+    subject: "West Papua"
+    category: "Resettlement"
+    event: "1970s-1990s - Transmigration programs resettle migrants into Papuan territories, changing demography and land use."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3361"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3362"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3363"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3364"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3365"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3366"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3367"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3368"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3369"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3370"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3371"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3372"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3373"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3374"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3375"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3376"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3377"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3378"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3379"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3380"
+    item_id: "ID-ITEM-0169"
+    period: "1998"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "3 July 1998 - Shooting of protesters at Biak during the Reformasi period; official and independent death tolls differ."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3381"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3382"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3383"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3384"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3385"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3386"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3387"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3388"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3389"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3390"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3391"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3392"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3393"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3394"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3395"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3396"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3397"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3398"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3399"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3400"
+    item_id: "ID-ITEM-0170"
+    period: "2000"
+    subject: "West Papua"
+    category: "Violence against civilians"
+    event: "October 2000 - Riots and security-force response in Wamena and Jayapura; Papuan and migrant casualties are documented."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3401"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3402"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Australian archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3403"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3404"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3405"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3406"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3407"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3408"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3409"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3410"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3411"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3412"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3413"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3414"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3415"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3416"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3417"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "UN documents"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3418"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3419"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3420"
+    item_id: "ID-ITEM-0171"
+    period: "2001-2021"
+    subject: "West Papua"
+    category: "Autonomy framework"
+    event: "2001-2021 - Special Autonomy (Law 21/2001) is extended in 2021 (Law 2/2021); Papuan critics dispute its benefits and its consultation record."
+    evidence_family: "US congressional records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3421"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3422"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Australian archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3423"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3424"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3425"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3426"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3427"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3428"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3429"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3430"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3431"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3432"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3433"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3434"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3435"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3436"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3437"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "UN documents"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3438"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3439"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3440"
+    item_id: "ID-ITEM-0172"
+    period: "2003"
+    subject: "West Papua"
+    category: "Administrative division"
+    event: "2003 - Papua is divided into Papua and West Irian Jaya (later Papua Barat) over local objection."
+    evidence_family: "US congressional records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3441"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3442"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3443"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3444"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3445"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3446"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3447"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3448"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3449"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3450"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3451"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3452"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3453"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3454"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3455"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3456"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3457"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3458"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3459"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3460"
+    item_id: "ID-ITEM-0173"
+    period: "2011-2012"
+    subject: "West Papua"
+    category: "Assembly crackdown"
+    event: "2011-2012 - The Third Papuan People's Congress is held; security forces repress participants afterwards."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.amnesty.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3461"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3462"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3463"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3464"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3465"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3466"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3467"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3468"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3469"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3470"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3471"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3472"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3473"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3474"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3475"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3476"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3477"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3478"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3479"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3480"
+    item_id: "ID-ITEM-0174"
+    period: "2019"
+    subject: "West Papua"
+    category: "Displacement and riots"
+    event: "2019 - Fighting in Nduga displaces thousands; September-October riots in Wamena follow the Surabaya student arrests."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.hrw.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3481"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3482"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Australian archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3483"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3484"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3485"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3486"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3487"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3488"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3489"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3490"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3491"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3492"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3493"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3494"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3495"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3496"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3497"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "UN documents"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3498"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3499"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3500"
+    item_id: "ID-ITEM-0175"
+    period: "2022"
+    subject: "West Papua"
+    category: "Administrative expansion"
+    event: "2022 - Four new provinces are created (South, Central, Highland Papua, Southwest Papua) despite Papuan council objections."
+    evidence_family: "US congressional records"
+    source_anchor: "https://peraturan.go.id"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3501"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3502"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3503"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3504"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3505"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3506"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3507"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3508"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3509"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3510"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3511"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3512"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3513"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3514"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3515"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3516"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3517"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3518"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3519"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "WPH-VEC-3520"
+    item_id: "ID-ITEM-0176"
+    period: "2024-2026"
+    subject: "West Papua"
+    category: "Militarization and unrest"
+    event: "2024-2026 - Ongoing militarization and unrest documented in the current-events master repository."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
