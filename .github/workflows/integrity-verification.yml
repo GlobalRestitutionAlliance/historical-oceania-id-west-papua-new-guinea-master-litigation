@@ -1,0 +1,29 @@
+name: Evidentiary Integrity Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify-hashes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify SHA-256 Manifest
+        run: |
+          sha256sum -c VERIFICATION_KEYS/sha256_manifest.txt --strict
+
+      - name: Verify Vector Count (computed baseline)
+        run: |
+          EXPECTED=3520
+          ACTUAL=$(find .antigravity/knowledge/vector-index -name '*.yaml' -exec grep -h 'vector_id:' {} + 2>/dev/null | wc -l)
+          if [ "$ACTUAL" -ne "$EXPECTED" ]; then
+            echo "VECTOR COUNT MISMATCH: expected $EXPECTED, found $ACTUAL"
+            exit 1
+          fi
+          echo "$ACTUAL vector index entries confirmed."
